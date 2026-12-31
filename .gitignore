@@ -1,0 +1,28 @@
+# Permitir solamente carpetas del proyecto
+/*
+!/.gitignore
+!/README.md
+!/plugins/
+!/themes/
+!/elementor/
+!/scripts/
+
+# Archivos sensibles
+wp-config.php
+.env
+.env.*
+*.pem
+*.key
+
+# Bases de datos y respaldos
+*.sql
+*.sql.*
+*.tar.gz
+*.zip
+backups/
+
+# Archivos generados
+cache/
+uploads/
+node_modules/
+*.log
