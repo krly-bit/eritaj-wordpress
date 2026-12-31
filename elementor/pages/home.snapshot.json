@@ -1,0 +1,944 @@
+{
+    "title": "Inicio",
+    "slug": "pagina-de-ejemplo",
+    "page_settings": "",
+    "content": [
+        {
+            "id": "ce8e29c",
+            "elType": "container",
+            "settings": {
+                "content_width": "full",
+                "ha_cmc_text": "Happy Addons",
+                "ha_bg_parallax_switcher": "yes",
+                "flex_gap": {
+                    "column": "20",
+                    "row": "20",
+                    "isLinked": true,
+                    "unit": "px",
+                    "size": 20
+                },
+                "overflow": "hidden",
+                "html_tag": "main",
+                "margin": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0",
+                    "isLinked": true
+                },
+                "padding": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0",
+                    "isLinked": true
+                },
+                "presetTitle": "Contenedor",
+                "presetIcon": "eicon-container",
+                "width": {
+                    "unit": "%",
+                    "size": 100,
+                    "sizes": []
+                },
+                "min_height": {
+                    "unit": "px",
+                    "size": 0,
+                    "sizes": []
+                }
+            },
+            "elements": [
+                {
+                    "id": "5a1a360",
+                    "elType": "widget",
+                    "settings": {
+                        "banner_img": {
+                            "url": "http://eritajcomunidad.cl/wp-content/uploads/2026/06/WhatsApp-Image-2025-07-06-at-7.55.02-PM-1.jpeg",
+                            "id": 343,
+                            "size": "",
+                            "alt": "",
+                            "source": "library"
+                        },
+                        "Content-background_background": "classic",
+                        "Content-background_image": {
+                            "url": "http://eritajcomunidad.cl/wp-content/uploads/2026/06/WhatsApp-Image-2025-07-06-at-7.55.02-PM-1.jpeg",
+                            "id": 343,
+                            "size": "",
+                            "alt": "",
+                            "source": "library"
+                        },
+                        "title": "En la diversidad construimos comunidad",
+                        "description": "Un espacio de encuentro intercultural",
+                        "button_text": "Contáctanos",
+                        "Box-background_background": "classic",
+                        "ha_cmc_text": "Happy Addons",
+                        "Content-background_color": "#035D61",
+                        "Content-background_xpos": {
+                            "unit": "px",
+                            "size": 58,
+                            "sizes": []
+                        },
+                        "Content-background_size": "cover",
+                        "Box-background_color": "#596BE100",
+                        "Box-background_gradient_angle": {
+                            "unit": "deg",
+                            "size": 284,
+                            "sizes": []
+                        },
+                        "_margin": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": true
+                        },
+                        "_padding": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": true
+                        },
+                        "_element_width": "inherit",
+                        "__globals__": {
+                            "Content-background_color": "globals/colors?id=primary",
+                            "Box-background_color": ""
+                        },
+                        "content_style": "style_2",
+                        "btn_link": {
+                            "url": "#seccioncontacto",
+                            "is_external": false,
+                            "nofollow": true,
+                            "custom_attributes": ""
+                        }
+                    },
+                    "elements": [],
+                    "widgetType": "fundra_image_with_text_banner"
+                },
+                {
+                    "id": "1d4f81b",
+                    "elType": "widget",
+                    "settings": {
+                        "Content_Style": "style_2",
+                        "section_title": "",
+                        "list": [
+                            {
+                                "title": "Reflexión",
+                                "info": "",
+                                "_id": "c007f72",
+                                "icon": {
+                                    "value": {
+                                        "url": "http://eritajcomunidad.cl/wp-content/uploads/2026/06/018-talk.svg",
+                                        "id": 376
+                                    },
+                                    "library": "svg"
+                                }
+                            },
+                            {
+                                "title": "Encuentro",
+                                "info": "",
+                                "_id": "34e8e8d",
+                                "icon": {
+                                    "value": {
+                                        "url": "http://eritajcomunidad.cl/wp-content/uploads/2026/06/036-team.svg",
+                                        "id": 394
+                                    },
+                                    "library": "svg"
+                                }
+                            },
+                            {
+                                "title": "Diversidad",
+                                "info": "",
+                                "_id": "b3a99c8",
+                                "icon": {
+                                    "value": {
+                                        "url": "http://eritajcomunidad.cl/wp-content/uploads/2026/06/030-friends.svg",
+                                        "id": 388
+                                    },
+                                    "library": "svg"
+                                }
+                            }
+                        ],
+                        "Icon-Size": {
+                            "unit": "px",
+                            "size": 140,
+                            "sizes": []
+                        },
+                        "ha_cmc_text": "Happy Addons",
+                        "Container": {
+                            "unit": "%",
+                            "size": 100,
+                            "sizes": []
+                        },
+                        "Section-Padding": {
+                            "unit": "%",
+                            "top": "1",
+                            "right": "6",
+                            "bottom": "1",
+                            "left": "9",
+                            "isLinked": false
+                        },
+                        "Section-Margin": {
+                            "unit": "%",
+                            "top": "6",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "Box-Padding": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": true
+                        },
+                        "Box-Border-Radius": {
+                            "unit": "px",
+                            "top": "65",
+                            "right": "65",
+                            "bottom": "65",
+                            "left": "65",
+                            "isLinked": true
+                        },
+                        "_margin": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "_padding": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": true
+                        },
+                        "_element_width": "auto",
+                        "Section-Title-typography_typography": "custom",
+                        "Icon-color": "#E96118",
+                        "Title-color": "#302730",
+                        "Title-typography_typography": "custom",
+                        "Title-typography_font_family": "Poppins",
+                        "Title-typography_font_size": {
+                            "unit": "px",
+                            "size": 25,
+                            "sizes": []
+                        },
+                        "Title-typography_font_weight": "500",
+                        "Title-typography_font_style": "normal",
+                        "Info-typography_typography": "custom",
+                        "Box-Border_border": "none",
+                        "_flex_align_self": "stretch",
+                        "_flex_size": "shrink",
+                        "_css_classes": "icono-container",
+                        "_background_background": "classic",
+                        "Section-background_background": "classic",
+                        "Section-background_color": "#596BE1",
+                        "Info-color": "#DA4545",
+                        "Container_tablet": {
+                            "unit": "%",
+                            "size": "",
+                            "sizes": []
+                        },
+                        "Container_mobile": {
+                            "unit": "%",
+                            "size": 74,
+                            "sizes": []
+                        },
+                        "Section-Padding_tablet": {
+                            "unit": "%",
+                            "top": "",
+                            "right": "",
+                            "bottom": "",
+                            "left": "",
+                            "isLinked": true
+                        },
+                        "Section-Padding_mobile": {
+                            "unit": "%",
+                            "top": "9",
+                            "right": "9",
+                            "bottom": "9",
+                            "left": "9",
+                            "isLinked": true
+                        },
+                        "Content-background_background": "classic",
+                        "Content-background_color": "#F1F2FA",
+                        "__globals__": {
+                            "Section-background_color": "globals/colors?id=secondary",
+                            "Content-background_color": ""
+                        },
+                        "Section-Margin_tablet": {
+                            "unit": "%",
+                            "top": "",
+                            "right": "",
+                            "bottom": "",
+                            "left": "",
+                            "isLinked": true
+                        },
+                        "Section-Margin_mobile": {
+                            "unit": "%",
+                            "top": "",
+                            "right": "",
+                            "bottom": "",
+                            "left": "",
+                            "isLinked": true
+                        },
+                        "Icon-Size_mobile": {
+                            "unit": "px",
+                            "size": 91,
+                            "sizes": []
+                        },
+                        "Title-typography_font_size_mobile": {
+                            "unit": "px",
+                            "size": 27,
+                            "sizes": []
+                        },
+                        "Box-Border-Radius_mobile": {
+                            "unit": "px",
+                            "top": "10",
+                            "right": "10",
+                            "bottom": "10",
+                            "left": "10",
+                            "isLinked": true
+                        },
+                        "_padding_mobile": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": true
+                        }
+                    },
+                    "elements": [],
+                    "widgetType": "fundra_icon_with_text"
+                },
+                {
+                    "id": "85c682e",
+                    "elType": "widget",
+                    "settings": {
+                        "section_title": "Nuestras Iniciativas",
+                        "list": [
+                            {
+                                "item_title": "Clubes de Lectura",
+                                "_id": "88d2e64",
+                                "item_image": {
+                                    "url": "http://eritajcomunidad.cl/wp-content/uploads/2026/06/encuentros-lectura.png",
+                                    "id": 452,
+                                    "size": "",
+                                    "alt": "Encientros de lectura",
+                                    "source": "library"
+                                },
+                                "item_info": "En Eritaj nos juntamos a compartir en torno a la literatura, sociología, filosofía. La invitación es a pensar de forma colectiva y con un enfoque intercultural y decolonial que nos permita pensarnos desde el sur",
+                                "item_btn": ""
+                            },
+                            {
+                                "item_title": "Celebramos la Herencia Cultural Haitiana",
+                                "_id": "ff7761e",
+                                "item_image": {
+                                    "url": "http://eritajcomunidad.cl/wp-content/uploads/2026/06/identidad2conformato.png",
+                                    "id": 451,
+                                    "size": "",
+                                    "alt": "Mujer Haitiana leyendo un poema por el día de Haití",
+                                    "source": "library"
+                                },
+                                "item_info": "La memoria, herencia e identidad cultural Haitiana se celebran en Eritaj. Porque en la diáspora seguimos unidos y conectados.",
+                                "item_btn": ""
+                            },
+                            {
+                                "_id": "0ca424f",
+                                "item_image": {
+                                    "url": "http://eritajcomunidad.cl/wp-content/uploads/2026/06/podcast.webp",
+                                    "id": 570,
+                                    "size": "",
+                                    "alt": "Foto de Laisouche con Vanessa Dacier en Podcast Eircast ",
+                                    "source": "library"
+                                },
+                                "item_title": "Nuestro Podcast",
+                                "item_info": "Te invitamos a escuchar el Podcast de Eritaj, Ericast Voces y Raíces. Un lugar donde nos conectamos con las historias de haitianas y haitianos que viven en Chile",
+                                "item_btn": "Ver más",
+                                "item_btn_link": {
+                                    "url": "https://eritajcomunidad.cl/nuestro-podcast-2/",
+                                    "is_external": false,
+                                    "nofollow": true,
+                                    "custom_attributes": ""
+                                }
+                            },
+                            {
+                                "item_title": "Hacemos comunidad",
+                                "_id": "13446cc",
+                                "item_image": {
+                                    "url": "http://eritajcomunidad.cl/wp-content/uploads/2026/06/salida-eritaj.png",
+                                    "id": 454,
+                                    "size": "",
+                                    "alt": "Paseo en grupo",
+                                    "source": "library"
+                                },
+                                "item_info": "El encuentro, la comunidad y la conexión tienen un lugar fundamental. En Eritaj nos encontramos a compartir y hacer comunidad",
+                                "item_btn": ""
+                            }
+                        ],
+                        "ha_cmc_text": "Happy Addons",
+                        "Container": {
+                            "unit": "px",
+                            "size": 853,
+                            "sizes": []
+                        },
+                        "Section-Title-color": "#035D61",
+                        "Section-Title-typography_typography": "custom",
+                        "Section-Title-typography_font_family": "Archivo Black",
+                        "Section-Title-typography_font_size": {
+                            "unit": "px",
+                            "size": 41,
+                            "sizes": []
+                        },
+                        "Image-Width": {
+                            "unit": "px",
+                            "size": 621,
+                            "sizes": []
+                        },
+                        "Program-Title-color": "#035D61",
+                        "Program-Title-typography_typography": "custom",
+                        "Program-Title-typography_font_family": "Poppins",
+                        "Program-Title-typography_font_size": {
+                            "unit": "px",
+                            "size": 31,
+                            "sizes": []
+                        },
+                        "Program-Title-typography_font_weight": "600",
+                        "Program-Info-color": "#020101",
+                        "Button-typography_typography": "custom",
+                        "Button-typography_font_family": "Archivo Black",
+                        "Button-typography_font_size": {
+                            "unit": "px",
+                            "size": 17,
+                            "sizes": []
+                        },
+                        "Button-background_background": "classic",
+                        "Button-Border_border": "none",
+                        "__globals__": {
+                            "Section-Title-color": "globals/colors?id=primary",
+                            "Program-Title-color": "globals/colors?id=primary",
+                            "Program-Title-typography_typography": "",
+                            "Button-background_color": "globals/colors?id=accent"
+                        }
+                    },
+                    "elements": [],
+                    "widgetType": "fundra_programs_and_initiative"
+                },
+                {
+                    "id": "950ad16",
+                    "elType": "widget",
+                    "settings": {
+                        "title": "Sobre la fundadora",
+                        "header_size": "h5",
+                        "align": "center",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Archivo Black",
+                        "typography_font_size": {
+                            "unit": "px",
+                            "size": 41,
+                            "sizes": []
+                        },
+                        "typography_font_weight": "600",
+                        "ha_cmc_text": "Happy Addons",
+                        "title_color": "#FFFFFF",
+                        "_margin": {
+                            "unit": "%",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "_margin_tablet": {
+                            "unit": "%",
+                            "top": "",
+                            "right": "",
+                            "bottom": "",
+                            "left": "",
+                            "isLinked": true
+                        },
+                        "_margin_mobile": {
+                            "unit": "%",
+                            "top": "",
+                            "right": "",
+                            "bottom": "",
+                            "left": "",
+                            "isLinked": true
+                        },
+                        "_padding": {
+                            "unit": "%",
+                            "top": "02",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "_padding_tablet": {
+                            "unit": "%",
+                            "top": "",
+                            "right": "",
+                            "bottom": "",
+                            "left": "",
+                            "isLinked": true
+                        },
+                        "_padding_mobile": {
+                            "unit": "%",
+                            "top": "",
+                            "right": "",
+                            "bottom": "",
+                            "left": "",
+                            "isLinked": true
+                        },
+                        "_background_background": "classic",
+                        "_background_color": "#596BE1",
+                        "__globals__": {
+                            "_background_color": "globals/colors?id=secondary",
+                            "title_color": ""
+                        }
+                    },
+                    "elements": [],
+                    "widgetType": "heading"
+                }
+            ],
+            "isInner": false
+        },
+        {
+            "id": "b1a9043",
+            "elType": "container",
+            "settings": {
+                "ha_cmc_text": "Happy Addons",
+                "background_overlay_background": "classic",
+                "background_overlay_opacity": {
+                    "unit": "px",
+                    "size": 1,
+                    "sizes": []
+                },
+                "__globals__": {
+                    "background_overlay_color": "globals/colors?id=secondary"
+                }
+            },
+            "elements": [
+                {
+                    "id": "12812d1",
+                    "elType": "widget",
+                    "settings": {
+                        "width": {
+                            "unit": "%",
+                            "size": 65,
+                            "sizes": []
+                        },
+                        "align": "center",
+                        "text": "Separador",
+                        "weight": {
+                            "unit": "px",
+                            "size": 2.29999999999999982236431605997495353221893310546875,
+                            "sizes": []
+                        },
+                        "gap": {
+                            "unit": "px",
+                            "size": 11,
+                            "sizes": []
+                        },
+                        "ha_cmc_text": "Happy Addons",
+                        "__globals__": {
+                            "color": "globals/colors?id=accent"
+                        }
+                    },
+                    "elements": [],
+                    "widgetType": "divider"
+                },
+                {
+                    "id": "845401d",
+                    "elType": "widget",
+                    "settings": {
+                        "name": "Vanessa Dacier",
+                        "designation": "Vanessa es estudiante de trabajo social. Se ha dedicado a acompañar procesos de migración, mediación lectura y gestión cultural.",
+                        "list": [
+                            {
+                                "_id": "1544b95"
+                            }
+                        ],
+                        "ha_cmc_text": "Happy Addons",
+                        "team_img": {
+                            "url": "http://eritajcomunidad.cl/wp-content/uploads/2026/06/vanessa-dacier.jpg",
+                            "id": 577,
+                            "size": "",
+                            "alt": "Fotografía Vanessa Dacier Presidenta Eritaj",
+                            "source": "library"
+                        },
+                        "name_link": {
+                            "url": "",
+                            "is_external": false,
+                            "nofollow": true,
+                            "custom_attributes": ""
+                        },
+                        "_element_width": "initial",
+                        "_element_custom_width": {
+                            "unit": "%",
+                            "size": 32,
+                            "sizes": []
+                        },
+                        "_flex_align_self": "center",
+                        "Content_Style": "style_4",
+                        "Box-Border-Radius": {
+                            "unit": "px",
+                            "top": "55",
+                            "right": "55",
+                            "bottom": "55",
+                            "left": "55",
+                            "isLinked": true
+                        },
+                        "_element_custom_width_mobile": {
+                            "unit": "%",
+                            "size": 82,
+                            "sizes": []
+                        },
+                        "Designation-color": "#444444",
+                        "Designation-typography_typography": "custom",
+                        "__globals__": {
+                            "Designation-color": ""
+                        }
+                    },
+                    "elements": [],
+                    "widgetType": "fundra_team_single"
+                }
+            ],
+            "isInner": false
+        },
+        {
+            "id": "5f0d667d",
+            "elType": "container",
+            "settings": {
+                "ha_cmc_text": "Happy Addons",
+                "content_width": "full",
+                "flex_gap": {
+                    "column": "0",
+                    "row": "0",
+                    "isLinked": false,
+                    "unit": "px",
+                    "size": 0
+                },
+                "padding": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0",
+                    "isLinked": true
+                },
+                "boxed_width_tablet": {
+                    "unit": "%",
+                    "size": "",
+                    "sizes": []
+                },
+                "boxed_width_mobile": {
+                    "unit": "%",
+                    "size": "",
+                    "sizes": []
+                }
+            },
+            "elements": [
+                {
+                    "id": "dc54289",
+                    "elType": "widget",
+                    "settings": {
+                        "classes": {
+                            "$$type": "classes",
+                            "value": [
+                                "e-dc54289-8835dbf"
+                            ]
+                        },
+                        "paragraph": {
+                            "$$type": "html-v3",
+                            "value": {
+                                "content": null,
+                                "children": []
+                            }
+                        },
+                        "link": {
+                            "$$type": "link",
+                            "value": []
+                        }
+                    },
+                    "elements": [],
+                    "widgetType": "e-paragraph",
+                    "styles": {
+                        "e-dc54289-8835dbf": {
+                            "id": "e-dc54289-8835dbf",
+                            "label": "local",
+                            "type": "class",
+                            "variants": [
+                                {
+                                    "meta": {
+                                        "breakpoint": "desktop",
+                                        "state": null
+                                    },
+                                    "props": {
+                                        "width": {
+                                            "$$type": "size",
+                                            "value": {
+                                                "size": 100,
+                                                "unit": "%"
+                                            }
+                                        },
+                                        "font-family": {
+                                            "$$type": "string",
+                                            "value": "Poppins"
+                                        },
+                                        "font-size": {
+                                            "$$type": "size",
+                                            "value": {
+                                                "size": 20,
+                                                "unit": "px"
+                                            }
+                                        },
+                                        "color": {
+                                            "$$type": "color",
+                                            "value": "#ffffff"
+                                        },
+                                        "line-height": {
+                                            "$$type": "size",
+                                            "value": {
+                                                "size": 1.5,
+                                                "unit": "em"
+                                            }
+                                        },
+                                        "text-align": {
+                                            "$$type": "string",
+                                            "value": "center"
+                                        },
+                                        "padding": {
+                                            "$$type": "dimensions",
+                                            "value": {
+                                                "block-start": {
+                                                    "$$type": "size",
+                                                    "value": {
+                                                        "size": 15,
+                                                        "unit": "px"
+                                                    }
+                                                },
+                                                "block-end": {
+                                                    "$$type": "size",
+                                                    "value": {
+                                                        "size": 0,
+                                                        "unit": "px"
+                                                    }
+                                                },
+                                                "inline-start": {
+                                                    "$$type": "size",
+                                                    "value": {
+                                                        "size": 30,
+                                                        "unit": "%"
+                                                    }
+                                                },
+                                                "inline-end": {
+                                                    "$$type": "size",
+                                                    "value": {
+                                                        "size": 30,
+                                                        "unit": "%"
+                                                    }
+                                                }
+                                            }
+                                        },
+                                        "margin": {
+                                            "$$type": "size",
+                                            "value": {
+                                                "size": 0,
+                                                "unit": "px"
+                                            }
+                                        },
+                                        "background": {
+                                            "$$type": "background",
+                                            "value": {
+                                                "color": {
+                                                    "$$type": "color",
+                                                    "value": "#596be1"
+                                                },
+                                                "clip": {
+                                                    "$$type": "string",
+                                                    "value": "border-box"
+                                                }
+                                            }
+                                        },
+                                        "display": {
+                                            "$$type": "string",
+                                            "value": "block"
+                                        }
+                                    },
+                                    "custom_css": null
+                                }
+                            ]
+                        }
+                    },
+                    "interactions": [],
+                    "editor_settings": [],
+                    "version": "0.0"
+                }
+            ],
+            "isInner": false
+        },
+        {
+            "id": "6cd1d30",
+            "elType": "container",
+            "settings": {
+                "ha_cmc_text": "Happy Addons"
+            },
+            "elements": [],
+            "isInner": false
+        },
+        {
+            "id": "265f01e",
+            "elType": "container",
+            "settings": {
+                "ha_cmc_text": "Happy Addons",
+                "_element_id": "seccioncontacto"
+            },
+            "elements": [
+                {
+                    "id": "5c3ec1f",
+                    "elType": "widget",
+                    "settings": {
+                        "title": "Contáctanos",
+                        "header_size": "h5",
+                        "align": "center",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Archivo Black",
+                        "typography_font_size": {
+                            "unit": "px",
+                            "size": 41,
+                            "sizes": []
+                        },
+                        "typography_font_weight": "600",
+                        "ha_cmc_text": "Happy Addons",
+                        "title_color": "#035D61",
+                        "_margin": {
+                            "unit": "%",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "_margin_tablet": {
+                            "unit": "%",
+                            "top": "",
+                            "right": "",
+                            "bottom": "",
+                            "left": "",
+                            "isLinked": true
+                        },
+                        "_margin_mobile": {
+                            "unit": "%",
+                            "top": "",
+                            "right": "",
+                            "bottom": "",
+                            "left": "",
+                            "isLinked": true
+                        },
+                        "_padding": {
+                            "unit": "%",
+                            "top": "02",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "_padding_tablet": {
+                            "unit": "%",
+                            "top": "",
+                            "right": "",
+                            "bottom": "",
+                            "left": "",
+                            "isLinked": true
+                        },
+                        "_padding_mobile": {
+                            "unit": "%",
+                            "top": "",
+                            "right": "",
+                            "bottom": "",
+                            "left": "",
+                            "isLinked": true
+                        },
+                        "_background_background": "classic",
+                        "_background_color": "#596BE100",
+                        "__globals__": {
+                            "_background_color": "",
+                            "title_color": "globals/colors?id=primary"
+                        }
+                    },
+                    "elements": [],
+                    "widgetType": "heading"
+                }
+            ],
+            "isInner": false
+        },
+        {
+            "id": "a8d9642",
+            "elType": "container",
+            "settings": {
+                "grid_columns_grid": {
+                    "unit": "fr",
+                    "size": "3"
+                },
+                "grid_rows_grid": {
+                    "unit": "fr",
+                    "size": 1
+                },
+                "grid_rows_grid_mobile": {
+                    "unit": "fr",
+                    "size": "2"
+                },
+                "ha_cmc_text": "Happy Addons",
+                "boxed_width": {
+                    "unit": "px",
+                    "size": 500,
+                    "sizes": []
+                },
+                "flex_justify_content": "center",
+                "flex_align_items": "center",
+                "flex_wrap": "wrap",
+                "flex_align_content": "center",
+                "grid_auto_flow": "column",
+                "grid_justify_items": "center",
+                "overflow": "hidden",
+                "html_tag": "section",
+                "_flex_align_self": "flex-end",
+                "_flex_order": "start",
+                "_flex_size": "custom",
+                "_flex_grow": 5,
+                "presetTitle": "Contenedor",
+                "presetIcon": "eicon-container"
+            },
+            "elements": [
+                {
+                    "id": "eaf7f85",
+                    "elType": "widget",
+                    "settings": {
+                        "form_id": "12",
+                        "html_class": "contact",
+                        "ha_cmc_text": "Happy Addons",
+                        "_element_width": "inherit",
+                        "_grid_column": "3",
+                        "_grid_row": "2",
+                        "_flex_align_self": "center",
+                        "_css_classes": "contacto",
+                        "_flex_order": "end"
+                    },
+                    "elements": [],
+                    "widgetType": "ha-cf7"
+                }
+            ],
+            "isInner": false
+        }
+    ]
+}
